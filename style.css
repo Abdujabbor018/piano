@@ -1,0 +1,72 @@
+body {
+  @import url('https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap');
+  text-align: center;
+  background-color: #283149;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.text {
+  font-family: "Momo Signature", cursive;
+  color: white;
+font-size: 200px;
+}
+.a{
+  background-image: url("uno.png");
+  background-size: cover;
+  width: 100px;
+  height: 300px;
+  border-radius: 20px;
+}
+.s{
+  background-image: url("dos.png");
+  background-size: cover;
+  width: 100px;
+  height: 300px;
+  border-radius: 20px;
+}
+.d{
+  background-image: url("uno.png");
+  background-size: cover;
+  width: 100px;
+  height: 300px;
+  border-radius: 20px;
+}
+.f{
+  background-image: url("dos.png");
+  background-size: cover;
+  width: 100px;
+  height: 300px;
+  border-radius: 20px;
+}
+.g{
+ background-image: url("uno.png");
+  background-size: cover;
+  width: 100px;
+  height: 300px;
+  border-radius: 20px;
+}
+.h{
+  background-image: url("dos.png");
+  background-size: cover;
+  width: 100px;
+  height: 300px;
+  border-radius: 20px;
+}
+.j{
+  background-image: url("uno.png");
+  background-size: cover;
+  width: 100px;
+  height: 300px;
+  border-radius: 20px;
+}
+.k{
+  background-image: url("dos.png");
+  background-size: cover;
+  width: 100px;
+  height: 300px;
+  border-radius: 20px;
+}
+.piano{
+  margin-bottom: 100px;
+}
